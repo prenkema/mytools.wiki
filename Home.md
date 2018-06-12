@@ -8,4 +8,4 @@ Welcome to the mytools wiki!
 
 ![](/Users/peter/Downloads/10thingsputcv.jpg)
 
-[go here[i8]]
+[go here(i8)]
